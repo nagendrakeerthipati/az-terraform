@@ -1,0 +1,2 @@
+# az-terraform
+terraform practice
