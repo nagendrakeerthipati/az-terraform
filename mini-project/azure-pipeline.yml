@@ -1,0 +1,15 @@
+trigger:
+- main
+
+pool:
+  vmImage: ubuntu-latest
+
+steps:
+- script: |
+    terraform init
+    terraform plan
+  displayName: Terraform Plan
+
+- script: |
+    docker build -t devopsapp:v1 .
+  displayName: Build Docker Image
